@@ -1,8 +1,8 @@
 # vifhlab
 
-Je publie ici de petits projets libres, faits sur mon temps libre : de la domotique et de l'IA qui tourne en local, sans dépendre d'un service en ligne.
+Je publie ici de petits projets libres, faits sur mon temps libre : domotique et IA locales, sans dépendre d'un service en ligne.
 
-*Small open source projects, made in my spare time: home automation and AI that runs locally.*
+*Small open source projects, made in my spare time: local home automation and AI.*
 
 ## Projets
 
