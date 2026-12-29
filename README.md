@@ -8,7 +8,7 @@ Small open source projects made in my spare time: home automation and AI that ru
 
 ### [Assist FR hors ligne](https://github.com/vifhlab/assist-fr-offline)
 
-A Home Assistant integration that understands commands written in French, offline and without a large language model. [Try it in your browser](https://huggingface.co/spaces/vifhlab/ha-intents-fr-demo). Its documentation is in French.
+A Home Assistant integration that understands commands in French, spoken or typed, offline and without any cloud service. [Try it in your browser](https://huggingface.co/spaces/vifhlab/ha-intents-fr-demo). Its documentation is in French.
 
 Two other projects were made for it, and can be used on their own:
 
@@ -33,7 +33,7 @@ De petits projets libres, faits sur mon temps libre : de la domotique et de l'IA
 
 ### [Assist FR hors ligne](https://github.com/vifhlab/assist-fr-offline)
 
-Une intégration Home Assistant qui comprend les commandes écrites en français, sans Internet et sans grand modèle de langage. [Essayer dans le navigateur](https://huggingface.co/spaces/vifhlab/ha-intents-fr-demo).
+Une intégration Home Assistant qui comprend les commandes en français, à la voix ou à l'écrit, hors ligne et sans cloud. [Essayer dans le navigateur](https://huggingface.co/spaces/vifhlab/ha-intents-fr-demo).
 
 Deux autres projets ont été faits pour elle, et peuvent servir seuls :
 
