@@ -6,13 +6,13 @@ Small open source projects made in my spare time: home automation and AI that ru
 
 ## Projects
 
-### [Assist FR hors ligne](https://github.com/vifhlab/assist-fr-offline)
+### [Zélie](https://github.com/vifhlab/zelie)
 
 A Home Assistant integration that understands commands in French, spoken or typed, offline and without any cloud service. [Try it in your browser](https://huggingface.co/spaces/vifhlab/ha-intents-fr-demo). Its documentation is in French.
 
 Two other projects were made for it, and can be used on their own:
 
-- [distilcamembert-ha-intents-fr](https://huggingface.co/vifhlab/distilcamembert-ha-intents-fr): the AI model inside Assist FR. It works out what a sentence asks for, among 53 intents.
+- [distilcamembert-ha-intents-fr](https://huggingface.co/vifhlab/distilcamembert-ha-intents-fr): the AI model inside Zélie. It works out what a sentence asks for, among 53 intents.
 - [ha-intents-fr](https://huggingface.co/datasets/vifhlab/ha-intents-fr): the French sentences and the scripts used to train that model.
 
 ### [Parcel Butler](https://github.com/vifhlab/parcel-butler) (beta)
@@ -31,13 +31,13 @@ A question about a project? Open an issue in its repository.
 
 De petits projets libres, faits sur mon temps libre : de la domotique et de l'IA qui tournent à la maison, sur ton propre matériel.
 
-### [Assist FR hors ligne](https://github.com/vifhlab/assist-fr-offline)
+### [Zélie](https://github.com/vifhlab/zelie)
 
 Une intégration Home Assistant qui comprend les commandes en français, à la voix ou à l'écrit, hors ligne et sans cloud. [Essayer dans le navigateur](https://huggingface.co/spaces/vifhlab/ha-intents-fr-demo).
 
 Deux autres projets ont été faits pour elle, et peuvent servir seuls :
 
-- [distilcamembert-ha-intents-fr](https://huggingface.co/vifhlab/distilcamembert-ha-intents-fr) : le modèle d'IA d'Assist FR. Il reconnaît ce que demande une phrase, parmi 53 intentions.
+- [distilcamembert-ha-intents-fr](https://huggingface.co/vifhlab/distilcamembert-ha-intents-fr) : le modèle d'IA de Zélie. Il reconnaît ce que demande une phrase, parmi 53 intentions.
 - [ha-intents-fr](https://huggingface.co/datasets/vifhlab/ha-intents-fr) : les phrases en français et les scripts qui ont servi à entraîner ce modèle.
 
 ### [Parcel Butler](https://github.com/vifhlab/parcel-butler) (bêta)
