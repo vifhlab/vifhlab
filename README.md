@@ -2,7 +2,7 @@
 
 **English** | [Français](#en-français)
 
-Small open source projects made in my spare time: home automation and AI that run at home, on your own hardware.
+Small open source projects made in my spare time: home automation and AI that run locally, on personal hardware.
 
 ## Projects
 
@@ -17,7 +17,7 @@ Two other projects were made for it, and can be used on their own:
 
 ### [Parcel Butler](https://github.com/vifhlab/parcel-butler) (beta)
 
-A Home Assistant integration that tracks your parcels from your own home, and finds the tracking numbers in your mailboxes.
+A Home Assistant integration that tracks parcels locally, and finds the tracking numbers in mailboxes.
 
 ## Follow and support
 
@@ -29,7 +29,7 @@ A question about a project? Open an issue in its repository.
 
 ## En français
 
-De petits projets libres, faits sur mon temps libre : de la domotique et de l'IA qui tournent à la maison, sur ton propre matériel.
+De petits projets libres, faits sur mon temps libre : de la domotique et de l'IA qui fonctionnent localement, sur du matériel personnel.
 
 ### [Zélie](https://github.com/vifhlab/zelie)
 
@@ -42,10 +42,10 @@ Deux autres projets ont été faits pour elle, et peuvent servir seuls :
 
 ### [Parcel Butler](https://github.com/vifhlab/parcel-butler) (bêta)
 
-Une intégration Home Assistant qui suit tes colis depuis chez toi, et trouve les numéros de suivi dans tes boîtes mail. Sa documentation est en anglais.
+Une intégration Home Assistant qui suit les colis localement, et trouve les numéros de suivi dans les boîtes mail. Sa [documentation](https://github.com/vifhlab/parcel-butler/blob/main/README.fr.md) existe en français.
 
 ### Suivre et soutenir
 
 [Hugging Face](https://huggingface.co/vifhlab) pour les modèles et les données, [Ko-fi](https://ko-fi.com/vifhlab) pour encourager la suite.
 
-Une question sur un projet ? Ouvre un ticket dans son dépôt.
+Une question sur un projet ? Ouvrir un ticket dans son dépôt.
